@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "480888255812",
+    "project_id": "sistem-absensi-b7e92",
+    "storage_bucket": "sistem-absensi-b7e92.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:480888255812:android:da39c3a3865d2ec3431311",
+        "android_client_info": {
+          "package_name": "com.absenku.absenku"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBfjZkwrsXF_jscw-5MFAosyMIpJGIunXk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
